@@ -9,15 +9,18 @@ import UIKit
 
 class ViewController: UIViewController {
     var carArray: [CarProperty] = []
+    
     @IBOutlet weak var label: UILabel!
     
-    override func viewDidLoad() {
+    override func viewDidLoad(){
+        
         super.viewDidLoad()
         self.label.text = "Hello WRLD"
         self.label.textColor = .red
        
         self.createCar()
     }
+    
     func createCar() {
         let firstCar = CarProperty(
             engine: "4.4",
